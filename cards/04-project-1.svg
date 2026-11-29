@@ -243,7 +243,7 @@
 
             <text x="663" y="88" fill="#173D32"
                   font-size="25" font-weight="760">
-                0.94730
+                0.94765
             </text>
 
             <text x="664" y="105" fill="#587064"
@@ -275,7 +275,7 @@
 
             <text x="615" y="29" text-anchor="end" fill="#587064"
                   font-size="7.2" class="mono">
-                GENAI · AGENT SYSTEMS
+                GENAI · AGENTIC AI
             </text>
         </a>
         </g></svg>

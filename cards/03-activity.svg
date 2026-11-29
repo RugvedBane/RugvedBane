@@ -166,7 +166,11 @@
         
         <text x="225" y="91" fill="#173D32"
               font-size="25" font-weight="740">
+<<<<<<< HEAD
             6
+=======
+            0
+>>>>>>> 2816fbe (Refine GitHub profile cards)
         </text>
         <text x="226" y="108" fill="#587064" font-size="8.5"
               letter-spacing=".35">

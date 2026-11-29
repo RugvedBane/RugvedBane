@@ -79,12 +79,12 @@ PROJECTS = [
         ),
         "stack": ["Python", "LangGraph", "DeepSeek", "Kaggle CLI", "Streamlit"],
         "repo": f"https://github.com/{USERNAME}/Kwest",
-        "primary_value": "0.94730",
+        "primary_value": "0.94765",
         "primary_label": "PUBLIC SCORE · S6E11",
         "secondary_value": "8",
         "secondary_label": "PURPOSE-BUILT KAGGLE TOOLS",
         "footnote": "Manual baseline: 0.94579",
-        "tag": "GENAI · AGENT SYSTEMS"
+        "tag": "GENAI · AGENTIC AI"
     },
     {
         "name": "Deepfake Audio Detector",
