@@ -151,13 +151,13 @@
     </text>
     <text x="815" y="51" text-anchor="end" fill="#2F6B4F"
           font-size="12" font-weight="700">
-        Nov · 100
+        Nov · 107
     </text>
 
     
         <text x="28" y="91" fill="#2F6B4F"
               font-size="25" font-weight="740">
-            207
+            216
         </text>
         <text x="29" y="108" fill="#587064" font-size="8.5"
               letter-spacing=".35">
@@ -166,7 +166,7 @@
         
         <text x="225" y="91" fill="#173D32"
               font-size="25" font-weight="740">
-            0
+            8
         </text>
         <text x="226" y="108" fill="#587064" font-size="8.5"
               letter-spacing=".35">
@@ -175,7 +175,7 @@
         
         <text x="405" y="91" fill="#173D32"
               font-size="25" font-weight="740">
-            58
+            60
         </text>
         <text x="406" y="108" fill="#587064" font-size="8.5"
               letter-spacing=".35">
@@ -321,13 +321,13 @@
         </text>
         
         <rect class="bar"
-              x="435" y="202"
-              width="29" height="11"
+              x="435" y="203"
+              width="29" height="10"
               rx="4" fill="#2F6B4F"
               style="animation-delay:1.080s"/>
 
         <text
-              x="449" y="193"
+              x="449" y="194"
               text-anchor="middle"
               fill="#2F6B4F" font-size="10"
               font-weight="700">
@@ -341,13 +341,13 @@
         </text>
         
         <rect class="bar"
-              x="500" y="193"
-              width="29" height="20"
+              x="500" y="194"
+              width="29" height="19"
               rx="4" fill="#2F6B4F"
               style="animation-delay:1.135s"/>
 
         <text
-              x="514" y="184"
+              x="514" y="185"
               text-anchor="middle"
               fill="#2F6B4F" font-size="10"
               font-weight="700">
@@ -361,13 +361,13 @@
         </text>
         
         <rect class="bar"
-              x="565" y="192"
-              width="29" height="21"
+              x="565" y="194"
+              width="29" height="19"
               rx="4" fill="#2F6B4F"
               style="animation-delay:1.190s"/>
 
         <text
-              x="579" y="183"
+              x="579" y="185"
               text-anchor="middle"
               fill="#2F6B4F" font-size="10"
               font-weight="700">
@@ -381,13 +381,13 @@
         </text>
         
         <rect class="bar"
-              x="630" y="202"
-              width="29" height="11"
+              x="630" y="203"
+              width="29" height="10"
               rx="4" fill="#2F6B4F"
               style="animation-delay:1.245s"/>
 
         <text
-              x="644" y="193"
+              x="644" y="194"
               text-anchor="middle"
               fill="#2F6B4F" font-size="10"
               font-weight="700">
@@ -411,7 +411,7 @@
               text-anchor="middle"
               fill="#2F6B4F" font-size="10"
               font-weight="700">
-            100
+            107
         </text>
 
         <text x="709" y="238"
@@ -431,7 +431,7 @@
               text-anchor="middle"
               fill="#2F6B4F" font-size="10"
               font-weight="700">
-            
+            2
         </text>
 
         <text x="774" y="238"
