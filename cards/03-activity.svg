@@ -157,7 +157,7 @@
     
         <text x="28" y="91" fill="#2F6B4F"
               font-size="25" font-weight="740">
-            216
+            218
         </text>
         <text x="29" y="108" fill="#587064" font-size="8.5"
               letter-spacing=".35">
@@ -431,7 +431,7 @@
               text-anchor="middle"
               fill="#2F6B4F" font-size="10"
               font-weight="700">
-            2
+            4
         </text>
 
         <text x="774" y="238"
