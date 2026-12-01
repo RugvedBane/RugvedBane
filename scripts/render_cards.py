@@ -752,7 +752,7 @@ def activity_card(stats, fonts):
               text-anchor="middle"
               fill="{ACCENT}" font-size="10"
               font-weight="700">
-            {value if is_best else ""}
+            {value if value > 0 else ""}
         </text>
 
         <text x="{x + 14}" y="238"
