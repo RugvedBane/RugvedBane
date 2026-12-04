@@ -5,13 +5,13 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rugvedbane/">
-    <img src="cards/02-link-2.svg" width="34%" alt="LinkedIn">
+    <img src="cards/02-link-2.svg" width="33.8%" alt="LinkedIn">
   </a>
   <a href="https://www.kaggle.com/rugvedbane">
-    <img src="cards/02-link-3.svg" width="34%" alt="Kaggle">
+    <img src="cards/02-link-3.svg" width="33.8%" alt="Kaggle">
   </a>
   <a href="https://rugvedbane.github.io">
-    <img src="cards/02-link-4.svg" width="34%" alt="Portfolio">
+    <img src="cards/02-link-4.svg" width="33.8%" alt="Portfolio">
   </a>
 </p>
 
