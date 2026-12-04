@@ -619,20 +619,30 @@ def count_up_smil(target, begin):
     return "".join(frames)
 
 
+
 def link_tiles(fonts):
-    """Generate the LinkedIn and Kaggle profile link tiles."""
+    """Generate three equal-sized professional profile link tiles."""
     links = [
         (
             "02-link-2.svg",
             "LINKEDIN",
-            "AI/ML work and professional updates",
+            "AI/ML & professional updates",
+            "VIEW PROFILE",
             "https://www.linkedin.com/in/rugvedbane/"
         ),
         (
             "02-link-3.svg",
             "KAGGLE",
-            "Expert · Notebooks and competitions",
+            "Competitions & notebooks",
+            "VIEW PROFILE",
             f"https://www.kaggle.com/{USERNAME.lower()}"
+        ),
+        (
+            "02-link-4.svg",
+            "PORTFOLIO",
+            "Projects & experience",
+            "VIEW WEBSITE",
+            "https://rugvedbane.github.io"
         )
     ]
 
@@ -640,7 +650,7 @@ def link_tiles(fonts):
     if old_card.exists():
         old_card.unlink()
 
-    for index, (filename, title, subtitle, url) in enumerate(links, 1):
+    for index, (filename, title, subtitle, action, url) in enumerate(links, 1):
         delay = 0.15 + index * 0.16
         number = f"{index:02d}"
 
@@ -696,10 +706,10 @@ def link_tiles(fonts):
 
             <text x="20" y="113" fill="{ACCENT}" font-size="10"
                   class="mono">
-                VIEW PROFILE
+                {esc(action)}
             </text>
 
-            <text x="104" y="113" fill="{ACCENT}"
+            <text x="112" y="113" fill="{ACCENT}"
                   font-size="12">
                 ↗
             </text>
