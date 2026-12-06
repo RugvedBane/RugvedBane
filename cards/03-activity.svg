@@ -157,7 +157,7 @@
     
         <text x="28" y="91" fill="#2F6B4F"
               font-size="25" font-weight="740">
-            231
+            232
         </text>
         <text x="29" y="108" fill="#587064" font-size="8.5"
               letter-spacing=".35">
@@ -166,7 +166,7 @@
         
         <text x="225" y="91" fill="#173D32"
               font-size="25" font-weight="740">
-            0
+            1
         </text>
         <text x="226" y="108" fill="#587064" font-size="8.5"
               letter-spacing=".35">
@@ -175,7 +175,7 @@
         
         <text x="405" y="91" fill="#173D32"
               font-size="25" font-weight="740">
-            63
+            64
         </text>
         <text x="406" y="108" fill="#587064" font-size="8.5"
               letter-spacing=".35">
@@ -421,17 +421,17 @@
         </text>
         
         <rect class="bar"
-              x="760" y="203"
-              width="29" height="10"
+              x="760" y="202"
+              width="29" height="11"
               rx="4" fill="#2F6B4F"
               style="animation-delay:1.355s"/>
 
         <text
-              x="774" y="194"
+              x="774" y="193"
               text-anchor="middle"
               fill="#2F6B4F" font-size="10"
               font-weight="700">
-            17
+            18
         </text>
 
         <text x="774" y="238"
