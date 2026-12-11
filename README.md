@@ -45,7 +45,3 @@
     <img src="cards/09-open-source.svg" width="100%" alt="Open Source Contributions">
   </a>
 </p>
-
-<p align="center">
-  <img src="cards/10-contributions.svg" width="100%" alt="GitHub Contribution Graph">
-</p>
