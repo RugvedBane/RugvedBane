@@ -1204,7 +1204,6 @@ def main():
     activity_card(stats, font_data)
     project_cards(font_data)
     open_source_card(font_data)
-    contribution_graph(stats, font_data)
 
     generated = sorted(OUT.glob("*.svg"))
     print(f"Generated {len(generated)} SVG cards.")
