@@ -134,20 +134,8 @@
               stroke="#CCD5C9"/>
 
         <g class="card">
-            
-        <circle cx="836" cy="22" r="4"
-                fill="#2F6B4F">
-            <animate
-                attributeName="opacity"
-                values=".3;1;.3"
-                dur="2.8s"
-                begin="1.1600000000000001s"
-                repeatCount="indefinite"
-            />
-        </circle>
-        
     
-        <a href="https://github.com/RugvedBane/deepfake-audio-detector">
+        <a href="https://github.com/RugvedBane/Kwest">
             <rect x="1" y="1" width="858" height="222"
                   rx="18" fill="transparent"/>
 
@@ -158,15 +146,15 @@
 
             <text x="24" y="68" fill="#173D32"
                   font-size="25" font-weight="750">
-                Deepfake Audio Detector
+                Kwest
             </text>
 
             <text x="25" y="92" fill="#2F6B4F" font-size="12"
                   font-weight="600">
-                End-to-end synthetic audio detection
+                Tool-using AI agent for Kaggle competitions
             </text>
 
-            <text x="25" y="119" fill="#587064" font-size="10.5"><tspan x="25" dy="0">EfficientNet-B0 on ASVspoof 2019 LA, with Grad-CAM, LLM explanations and a deployed</tspan><tspan x="25" dy="15">FastAPI service.</tspan></text>
+            <text x="25" y="119" fill="#587064" font-size="10.5"><tspan x="25" dy="0">Inspects data, analyzes features, generates model code, runs Kaggle kernels and</tspan><tspan x="25" dy="15">submits predictions.</tspan></text>
 
             <line x1="24" y1="150" x2="616" y2="150"
                   stroke="#CCD5C9" stroke-width="1"/>
@@ -178,53 +166,53 @@
 
             
         <rect x="83" y="157"
-              width="54" height="21"
+              width="48" height="21"
               rx="10.5" fill="#EAE6D9" stroke="#CCD5C9"/>
-        <text x="110.0"
+        <text x="107.0"
               y="171.1"
               text-anchor="middle" fill="#587064"
               font-size="8.2" font-weight="600">
-            PyTorch
+            Python
         </text>
         
-        <rect x="144" y="157"
-              width="95" height="21"
-              rx="10.5" fill="#EAE6D9" stroke="#CCD5C9"/>
-        <text x="191.5"
-              y="171.1"
-              text-anchor="middle" fill="#587064"
-              font-size="8.2" font-weight="600">
-            EfficientNet-B0
-        </text>
-        
-        <rect x="246" y="157"
-              width="54" height="21"
-              rx="10.5" fill="#EAE6D9" stroke="#CCD5C9"/>
-        <text x="273.0"
-              y="171.1"
-              text-anchor="middle" fill="#587064"
-              font-size="8.2" font-weight="600">
-            FastAPI
-        </text>
-        
-        <rect x="307" y="157"
+        <rect x="138" y="157"
               width="64" height="21"
               rx="10.5" fill="#EAE6D9" stroke="#CCD5C9"/>
-        <text x="339.0"
+        <text x="170.0"
+              y="171.1"
+              text-anchor="middle" fill="#587064"
+              font-size="8.2" font-weight="600">
+            LangGraph
+        </text>
+        
+        <rect x="209" y="157"
+              width="59" height="21"
+              rx="10.5" fill="#EAE6D9" stroke="#CCD5C9"/>
+        <text x="238.5"
+              y="171.1"
+              text-anchor="middle" fill="#587064"
+              font-size="8.2" font-weight="600">
+            DeepSeek
+        </text>
+        
+        <rect x="275" y="157"
+              width="69" height="21"
+              rx="10.5" fill="#EAE6D9" stroke="#CCD5C9"/>
+        <text x="309.5"
+              y="171.1"
+              text-anchor="middle" fill="#587064"
+              font-size="8.2" font-weight="600">
+            Kaggle CLI
+        </text>
+        
+        <rect x="351" y="157"
+              width="64" height="21"
+              rx="10.5" fill="#EAE6D9" stroke="#CCD5C9"/>
+        <text x="383.0"
               y="171.1"
               text-anchor="middle" fill="#587064"
               font-size="8.2" font-weight="600">
             Streamlit
-        </text>
-        
-        <rect x="378" y="157"
-              width="59" height="21"
-              rx="10.5" fill="#EAE6D9" stroke="#CCD5C9"/>
-        <text x="407.5"
-              y="171.1"
-              text-anchor="middle" fill="#587064"
-              font-size="8.2" font-weight="600">
-            Grad-CAM
         </text>
         
 
@@ -243,12 +231,12 @@
 
             <text x="663" y="88" fill="#173D32"
                   font-size="25" font-weight="760">
-                8.23%
+                0.94765
             </text>
 
             <text x="664" y="105" fill="#587064"
                   font-size="7.7" class="mono" letter-spacing=".1">
-                EQUAL ERROR RATE · TEST SET
+                PUBLIC SCORE · S6E11
             </text>
 
             <line x1="663" y1="117" x2="819" y2="117"
@@ -256,17 +244,17 @@
 
             <text x="663" y="148" fill="#2F6B4F"
                   font-size="18" font-weight="730">
-                263s → 6s
+                8
             </text>
 
             <text x="664" y="164" fill="#587064"
                   font-size="7.3" class="mono">
-                INFERENCE LATENCY · RAILWAY
+                PURPOSE-BUILT KAGGLE TOOLS
             </text>
 
             <text x="663" y="186" fill="#587064"
                   font-size="7.8">
-                Evaluated on 71,237 test samples
+                Manual baseline: 0.94579
             </text>
 
             <line x1="631" y1="43" x2="631" y2="193"
@@ -275,7 +263,7 @@
 
             <text x="615" y="29" text-anchor="end" fill="#587064"
                   font-size="7.2" class="mono">
-                AUDIO · DEEP LEARNING
+                GENAI · AGENTIC AI
             </text>
         </a>
         </g></svg>
