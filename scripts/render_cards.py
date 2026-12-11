@@ -1,3 +1,4 @@
+
 #!/usr/bin/env python3
 """Generate animated forest-green SVG cards for a GitHub profile README.
 
@@ -39,7 +40,7 @@ NAME = os.getenv("PROFILE_NAME", "Rugved Bane")
 
 HERO_LABEL = os.getenv(
     "HERO_LABEL",
-    "FORMER AI ENGINEER INTERN · NIRIKSHAN AI"
+    "MACHINE LEARNING · GENERATIVE AI"
 )
 
 TAGLINE_1 = os.getenv(
@@ -71,6 +72,22 @@ STATIC = os.getenv("STATIC", "0") == "1"
 # universal or production-wide performance guarantees.
 PROJECTS = [
     {
+        "name": "opsgraph-rag",
+        "subtitle": "Graph-aware RAG for engineering knowledge",
+        "description": (
+            "Combines dense, BM25 and graph retrieval with query routing, "
+            "role-based access control and citation validation."
+        ),
+        "stack": ["Python", "FAISS", "BM25", "NetworkX", "Groq", "Streamlit"],
+        "repo": f"https://github.com/{USERNAME}/opsgraph-rag",
+        "primary_value": "0.81",
+        "primary_label": "RECALL@5 · HELD-OUT TEST",
+        "secondary_value": "0/3",
+        "secondary_label": "UNAUTHORIZED DOCS EXPOSED",
+        "footnote": "Hybrid + graph + rule-based routing",
+        "tag": "RAG · RETRIEVAL ENGINEERING"
+    },
+    {
         "name": "Kwest",
         "subtitle": "Tool-using AI agent for Kaggle competitions",
         "description": (
@@ -101,22 +118,6 @@ PROJECTS = [
         "secondary_label": "INFERENCE LATENCY · RAILWAY",
         "footnote": "Evaluated on 71,237 test samples",
         "tag": "AUDIO · DEEP LEARNING"
-    },
-    {
-        "name": "UFC Fight Predictor",
-        "subtitle": "Time-aware fight outcome prediction",
-        "description": (
-            "Point-in-time fighter features and chronological evaluation "
-            "to reduce leakage in future-fight predictions."
-        ),
-        "stack": ["Python", "Pandas", "scikit-learn", "LightGBM", "Streamlit"],
-        "repo": f"https://github.com/{USERNAME}/UFC-Predictor",
-        "primary_value": "67.5%",
-        "primary_label": "BLENDED MODEL ACCURACY",
-        "secondary_value": "1,015",
-        "secondary_label": "FUTURE FIGHTS · TEST SET",
-        "footnote": "+8.6 pp vs. untuned Elo baseline",
-        "tag": "MACHINE LEARNING · SPORTS"
     }
 ]
 
@@ -322,10 +323,7 @@ def multiline_text(value, x, y, font_size=11, color=MUTED,
     )
 
 
-def svg_start(
-    width, height, delay, font_data, show_status_dot=True,
-    status_dot=None
-):
+def svg_start(width, height, delay, font_data):
     inter, fira = font_data
     font_css = ""
 
@@ -448,24 +446,6 @@ def svg_start(
     }
     """
 
-    smil = ""
-    if not STATIC and show_status_dot:
-        # Default position is preserved for existing cards. Individual cards
-        # can override it when their layout needs a slightly different anchor.
-        dot_x, dot_y, dot_radius = status_dot or (width - 28, 26, 3)
-        smil = f"""
-        <circle cx="{dot_x}" cy="{dot_y}" r="{dot_radius}"
-                fill="{ACCENT}">
-            <animate
-                attributeName="opacity"
-                values=".3;1;.3"
-                dur="2.8s"
-                begin="{delay}s"
-                repeatCount="indefinite"
-            />
-        </circle>
-        """
-
     return f"""
     <svg xmlns="http://www.w3.org/2000/svg"
          xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -501,18 +481,14 @@ def svg_start(
               stroke="{BORDER}"/>
 
         <g class="card">
-            {smil}
     """
 
 
-def save_card(filename, body, width, height, delay, fonts,
-              show_status_dot=True, status_dot=None):
+def save_card(filename, body, width, height, delay, fonts):
     OUT.mkdir(parents=True, exist_ok=True)
 
     content = (
-        svg_start(
-            width, height, delay, fonts, show_status_dot, status_dot
-        )
+        svg_start(width, height, delay, fonts)
         + body
         + "</g></svg>"
     )
@@ -565,9 +541,7 @@ def hero(fonts):
         }}
     </style>
 
-    <circle cx="38" cy="41" r="3.5" fill="{ACCENT}"/>
-
-    <text x="50" y="45" fill="{MUTED}" font-size="12"
+    <text x="38" y="45" fill="{MUTED}" font-size="12"
           letter-spacing="1.5" class="mono">
         {esc(HERO_LABEL)}
     </text>
@@ -617,7 +591,6 @@ def count_up_smil(target, begin):
         )
 
     return "".join(frames)
-
 
 
 def link_tiles(fonts):
@@ -724,15 +697,7 @@ def link_tiles(fonts):
         </g>
         """
 
-        save_card(
-            filename,
-            body,
-            280,
-            130,
-            delay,
-            fonts,
-            show_status_dot=False
-        )
+        save_card(filename, body, 280, 130, delay, fonts)
 
 
 def activity_card(stats, fonts):
@@ -823,10 +788,7 @@ def activity_card(stats, fonts):
     {''.join(bars)}
     """
 
-    save_card(
-        "03-activity.svg", body, 860, 250, .52, fonts,
-        show_status_dot=False
-    )
+    save_card("03-activity.svg", body, 860, 250, .52, fonts)
 
 
 def stack_pills(items, x=83, y=157, max_x=615):
@@ -974,8 +936,7 @@ def project_cards(fonts):
             860,
             224,
             .8 + index * .18,
-            fonts,
-            status_dot=(836, 22, 4)
+            fonts
         )
 
 
@@ -1072,10 +1033,7 @@ def open_source_card(fonts):
     </a>
     """
 
-    save_card(
-        "09-open-source.svg", body, 860, 274, 1.8, fonts,
-        show_status_dot=False
-    )
+    save_card("09-open-source.svg", body, 860, 274, 1.8, fonts)
 
 
 def contribution_graph(stats, fonts):
