@@ -20,20 +20,20 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/RugvedBane/opsgraph-rag">
+    <img src="cards/04-project-1.svg" width="100%" alt="opsgraph-rag">
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/RugvedBane/Kwest">
-    <img src="cards/04-project-1.svg" width="100%" alt="Kwest">
+    <img src="cards/04-project-2.svg" width="100%" alt="Kwest">
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/RugvedBane/deepfake-audio-detector">
-    <img src="cards/04-project-2.svg" width="100%" alt="Deepfake Audio Detector">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/RugvedBane/UFC-Predictor">
-    <img src="cards/04-project-3.svg" width="100%" alt="UFC Fight Predictor">
+    <img src="cards/04-project-3.svg" width="100%" alt="Deepfake Audio Detector">
   </a>
 </p>
 
@@ -46,3 +46,4 @@
 <p align="center">
   <img src="cards/10-contributions.svg" width="100%" alt="GitHub Contribution Graph">
 </p>
+ 
