@@ -569,47 +569,47 @@ def hero(fonts):
 def about_card(fonts):
     """Render the About Me card with an introduction and availability."""
     body = f"""
-    <text x="30" y="39" fill="{ACCENT}"
+    <text x="30" y="36" fill="{ACCENT}"
           font-size="12" font-weight="700" letter-spacing="1.5">
         ABOUT ME
     </text>
 
-    <text x="30" y="83" fill="{TEXT}"
+    <text x="30" y="76" fill="{TEXT}"
           font-size="26" font-weight="750">
         Models are only the start. I build the systems around them.
     </text>
 
-    <text x="30" y="115" fill="{MUTED}"
+    <text x="30" y="106" fill="{MUTED}"
           font-size="16" font-weight="650">
         I'm Rugved, a Machine Learning and GenAI Engineer.
     </text>
 
-    <text x="30" y="158" fill="{MUTED}" font-size="15.5">
+    <text x="30" y="146" fill="{MUTED}" font-size="15.5">
         <tspan x="30" dy="0">Most of my work sits at the intersection of model development and system engineering. I build retrieval</tspan>
-        <tspan x="30" dy="24">pipelines, connect LLMs with tools and workflows, and develop deep-learning applications. I also contribute to</tspan>
-        <tspan x="30" dy="24">open-source Python and machine learning libraries, including scikit-learn. On Kaggle, I'm a Notebooks Expert</tspan>
-        <tspan x="30" dy="24">and actively participate in machine learning competitions.</tspan>
+        <tspan x="30" dy="21">pipelines, connect LLMs with tools and workflows, and develop deep-learning applications. I also contribute to</tspan>
+        <tspan x="30" dy="21">open-source Python and machine learning libraries, including scikit-learn. On Kaggle, I'm a Notebooks Expert</tspan>
+        <tspan x="30" dy="21">and actively participate in machine learning competitions.</tspan>
     </text>
 
-    <line x1="30" y1="265" x2="830" y2="265"
+    <line x1="30" y1="238" x2="830" y2="238"
           stroke="{BORDER}" stroke-width="1"/>
 
-    <text x="30" y="292" fill="{ACCENT}"
+    <text x="30" y="262" fill="{ACCENT}"
           font-size="11" font-weight="700" letter-spacing="1.3">
         OPEN TO OPPORTUNITIES
     </text>
 
-    <text x="30" y="323" fill="{MUTED}" font-size="15.5">
+    <text x="30" y="291" fill="{MUTED}" font-size="15.5">
         <tspan x="30" dy="0">I'm open to part-time opportunities and freelance gigs in AI/ML. Have an interesting problem or need help</tspan>
-        <tspan x="30" dy="23">building an AI/ML solution? Feel free to reach out.</tspan>
+        <tspan x="30" dy="21">building an AI/ML solution? Feel free to reach out.</tspan>
     </text>
 
-    <line x1="30" y1="356" x2="102" y2="356"
+    <line x1="30" y1="326" x2="102" y2="326"
           stroke="{ACCENT}" stroke-width="1.5"
           stroke-linecap="round" opacity=".72"/>
     """
 
-    save_card("02-about.svg", body, 860, 376, .12, fonts)
+    save_card("02-about.svg", body, 860, 344, .12, fonts)
 
 
 def link_tiles(fonts):
