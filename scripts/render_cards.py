@@ -1,4 +1,3 @@
-
 #!/usr/bin/env python3
 """Generate animated forest-green SVG cards for a GitHub profile README.
 
@@ -38,11 +37,6 @@ ASSETS = ROOT / "assets"
 USERNAME = os.getenv("GITHUB_USERNAME", "RugvedBane")
 NAME = os.getenv("PROFILE_NAME", "Rugved Bane")
 
-HERO_LABEL = os.getenv(
-    "HERO_LABEL",
-    "MACHINE LEARNING · GENERATIVE AI"
-)
-
 TAGLINE_1 = os.getenv(
     "PROFILE_TAGLINE_1",
     "I build Machine Learning and GenAI systems."
@@ -54,7 +48,7 @@ TAGLINE_2 = os.getenv(
 )
 
 # Forest green + warm off-white palette. Keep these values consistent
-# across all cards to preserve the profile's visual identity.
+# across all cards to preserve the visual identity.
 ACCENT = "#2F6B4F"
 BG = "#F4F1E7"
 PANEL = "#EAE6D9"
@@ -68,8 +62,7 @@ LIGHT_GREEN = "#A8C686"
 STATIC = os.getenv("STATIC", "0") == "1"
 
 # All claims below are based on the linked project READMEs. Keep the
-# metrics tied to their evaluation context; avoid presenting them as
-# universal or production-wide performance guarantees.
+# metrics tied to their evaluation context.
 PROJECTS = [
     {
         "name": "opsgraph-rag",
@@ -309,6 +302,7 @@ def multiline_text(value, x, y, font_size=11, color=MUTED,
 
     weight_attr = f' font-weight="{weight}"' if weight else ""
     tspans = []
+
     for index, line in enumerate(lines):
         dy = 0 if index == 0 else line_height
         tspans.append(
@@ -340,6 +334,7 @@ def svg_start(width, height, delay, font_data):
         )
 
     animation_css = ""
+
     if not STATIC:
         animation_css = f"""
         .card {{
@@ -497,7 +492,7 @@ def save_card(filename, body, width, height, delay, fonts):
 
 
 def hero(fonts):
-    """Top profile card with name, positioning, focus areas and portrait."""
+    """Top profile card with name, taglines and portrait."""
     serif_regular, serif_italic = load_serif_fonts()
     serif_css = ""
 
@@ -521,9 +516,11 @@ def hero(fonts):
 
     portrait = ""
     portrait_file = ASSETS / "portrait-sketch.png"
+
     if portrait_file.exists():
         image_data = base64.b64encode(portrait_file.read_bytes()).decode()
         image_uri = f"data:image/png;base64,{image_data}"
+
         # The portrait intentionally occupies the right side without a box,
         # divider or extra frame, preserving the existing hero composition.
         portrait = f"""
@@ -540,11 +537,6 @@ def hero(fonts):
                          'Times New Roman', serif;
         }}
     </style>
-
-    <text x="38" y="45" fill="{MUTED}" font-size="12"
-          letter-spacing="1.5" class="mono">
-        {esc(HERO_LABEL)}
-    </text>
 
     <text x="34" y="128" fill="{TEXT}" font-size="92"
           letter-spacing="-1" class="serif">
@@ -574,23 +566,23 @@ def hero(fonts):
     save_card("01-hero.svg", body, 860, 300, 0, fonts)
 
 
-def count_up_smil(target, begin):
-    """Create 18 discrete SMIL text frames for a small tile counter."""
-    if STATIC:
-        return ""
+def about_card(fonts):
+    """Render a compact introduction card for the profile."""
+    body = f"""
+    <text x="28" y="61" fill="{TEXT}"
+          font-size="25" font-weight="730">
+        RAG &amp; retrieval / LLM agents / Applied ML
+    </text>
 
-    frames = []
-    for index in range(1, 19):
-        value = round(target * index / 18)
-        start = begin + (index - 1) * 0.045
-        frames.append(
-            f'<set attributeName="textContent" '
-            f'to="{value:02d}" '
-            f'begin="{start:.3f}s" '
-            f'dur="0.045s" fill="freeze"/>'
-        )
+    <text x="28" y="94" fill="{MUTED}" font-size="11.5">
+        I care about retrieval quality, evaluation, and making systems useful beyond a notebook.
+    </text>
 
-    return "".join(frames)
+    <line x1="28" y1="119" x2="832" y2="119"
+          stroke="{BORDER}" stroke-width="1" opacity=".8"/>
+    """
+
+    save_card("02-about.svg", body, 860, 145, .12, fonts)
 
 
 def link_tiles(fonts):
@@ -620,22 +612,15 @@ def link_tiles(fonts):
     ]
 
     old_card = OUT / "02-link-1.svg"
+
     if old_card.exists():
         old_card.unlink()
 
     for index, (filename, title, subtitle, action, url) in enumerate(links, 1):
         delay = 0.15 + index * 0.16
-        number = f"{index:02d}"
-
-        counter = (
-            f'<text x="235" y="48" text-anchor="end" '
-            f'fill="{ACCENT}" font-size="25" '
-            f'class="mono">{number}'
-            f'{count_up_smil(index, delay + 0.65)}'
-            f'</text>'
-        )
 
         shine = ""
+
         if not STATIC:
             shine = f"""
             <clipPath id="tile-clip-{index}">
@@ -652,8 +637,14 @@ def link_tiles(fonts):
             """
 
         subtitle_svg = multiline_text(
-            subtitle, x=20, y=87, font_size=10, color=MUTED,
-            line_height=12, max_chars=34, max_lines=2
+            subtitle,
+            x=20,
+            y=87,
+            font_size=10,
+            color=MUTED,
+            line_height=12,
+            max_chars=34,
+            max_lines=2
         )
 
         body = f"""
@@ -663,7 +654,7 @@ def link_tiles(fonts):
 
             <text x="20" y="28" fill="{ACCENT}"
                   font-size="9" class="mono">
-                0{index} / PROFILE
+                PROFILE
             </text>
 
             <text x="20" y="63" fill="{TEXT}"
@@ -687,7 +678,6 @@ def link_tiles(fonts):
                 ↗
             </text>
 
-            {counter}
             {shine}
 
             <a href="{esc(url)}">
@@ -708,6 +698,7 @@ def activity_card(stats, fonts):
     best_month_name = stats["best_month"][0]
 
     bars = []
+
     for index, (month, value) in enumerate(stats["months"]):
         x = 45 + index * 65
         bar_height = max(3, round(chart_height * value / max_value))
@@ -745,6 +736,7 @@ def activity_card(stats, fonts):
     ]
 
     metric_svg = []
+
     for x, value, label in metrics:
         metric_svg.append(f"""
         <text x="{x}" y="91" fill="{ACCENT if label == 'TOTAL CONTRIBUTIONS' else TEXT}"
@@ -807,9 +799,8 @@ def stack_pills(items, x=83, y=157, max_x=615):
             current_x = x
             current_y += pill_height + 4
 
-        # Project stacks are intentionally short; if one is edited later,
-        # its text is still constrained inside the pill.
         text_size = 8.2
+
         output.append(f"""
         <rect x="{current_x}" y="{current_y}"
               width="{pill_width}" height="{pill_height}"
@@ -821,6 +812,7 @@ def stack_pills(items, x=83, y=157, max_x=615):
             {esc(label)}
         </text>
         """)
+
         current_x += pill_width + gap
 
     return "".join(output), current_y + pill_height
@@ -833,6 +825,7 @@ def project_cards(fonts):
 
     for index, project in enumerate(PROJECTS, 1):
         pills, _ = stack_pills(project["stack"])
+
         description_svg = multiline_text(
             project["description"],
             x=25,
@@ -844,8 +837,6 @@ def project_cards(fonts):
             max_lines=2
         )
 
-        # Use fixed panel coordinates and reserved text baselines. The
-        # description and stack area cannot intrude into the metric panel.
         body = f"""
         <a href="{esc(project['repo'])}">
             <rect x="1" y="1" width="858" height="222"
@@ -972,6 +963,7 @@ def open_source_card(fonts):
     ]
 
     rows = []
+
     for index, (repo, description, status) in enumerate(prs):
         y = 82 + index * 46
         status_color = ACCENT if status == "MERGED" else "#A36B20"
@@ -1058,16 +1050,23 @@ def contribution_graph(stats, fonts):
         try:
             current_date = date.fromisoformat(day.get("date", ""))
             day_count = max(0, int(day.get("count", 0)))
+
             if current_date.day <= 7:
-                month_labels.append((x, calendar.month_abbr[current_date.month]))
+                month_labels.append(
+                    (x, calendar.month_abbr[current_date.month])
+                )
+
         except (TypeError, ValueError):
             day_count = 0
 
         level = max(0, min(4, int(day.get("level", 0) or 0)))
         reveal_delay = col * 0.045 + row * 0.008
         cell_animation = ""
+
         if not STATIC:
-            cell_animation = f'style="animation-delay:{reveal_delay:.3f}s"'
+            cell_animation = (
+                f'style="animation-delay:{reveal_delay:.3f}s"'
+            )
 
         cells.append(f"""
         <rect class="cell"
@@ -1083,10 +1082,13 @@ def contribution_graph(stats, fonts):
 
     labels_seen = set()
     month_svg = []
+
     for x, month in month_labels:
         if month in labels_seen:
             continue
+
         labels_seen.add(month)
+
         month_svg.append(f"""
         <text x="{x}" y="59" fill="{MUTED}"
               font-size="7.8">

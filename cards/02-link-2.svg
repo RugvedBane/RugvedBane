@@ -141,7 +141,7 @@
 
             <text x="20" y="28" fill="#2F6B4F"
                   font-size="9" class="mono">
-                01 / PROFILE
+                PROFILE
             </text>
 
             <text x="20" y="63" fill="#173D32"
@@ -165,7 +165,6 @@
                 ↗
             </text>
 
-            <text x="235" y="48" text-anchor="end" fill="#2F6B4F" font-size="25" class="mono">01<set attributeName="textContent" to="00" begin="0.960s" dur="0.045s" fill="freeze"/><set attributeName="textContent" to="00" begin="1.005s" dur="0.045s" fill="freeze"/><set attributeName="textContent" to="00" begin="1.050s" dur="0.045s" fill="freeze"/><set attributeName="textContent" to="00" begin="1.095s" dur="0.045s" fill="freeze"/><set attributeName="textContent" to="00" begin="1.140s" dur="0.045s" fill="freeze"/><set attributeName="textContent" to="00" begin="1.185s" dur="0.045s" fill="freeze"/><set attributeName="textContent" to="00" begin="1.230s" dur="0.045s" fill="freeze"/><set attributeName="textContent" to="00" begin="1.275s" dur="0.045s" fill="freeze"/><set attributeName="textContent" to="00" begin="1.320s" dur="0.045s" fill="freeze"/><set attributeName="textContent" to="01" begin="1.365s" dur="0.045s" fill="freeze"/><set attributeName="textContent" to="01" begin="1.410s" dur="0.045s" fill="freeze"/><set attributeName="textContent" to="01" begin="1.455s" dur="0.045s" fill="freeze"/><set attributeName="textContent" to="01" begin="1.500s" dur="0.045s" fill="freeze"/><set attributeName="textContent" to="01" begin="1.545s" dur="0.045s" fill="freeze"/><set attributeName="textContent" to="01" begin="1.590s" dur="0.045s" fill="freeze"/><set attributeName="textContent" to="01" begin="1.635s" dur="0.045s" fill="freeze"/><set attributeName="textContent" to="01" begin="1.680s" dur="0.045s" fill="freeze"/><set attributeName="textContent" to="01" begin="1.725s" dur="0.045s" fill="freeze"/></text>
             
             <clipPath id="tile-clip-1">
                 <rect x="1" y="1" width="278" height="128" rx="16"/>
