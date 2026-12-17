@@ -150,13 +150,13 @@
     </text>
     <text x="815" y="51" text-anchor="end" fill="#2F6B4F"
           font-size="12" font-weight="700">
-        Dec · 135
+        Dec · 138
     </text>
 
     
         <text x="28" y="91" fill="#2F6B4F"
               font-size="25" font-weight="740">
-            349
+            352
         </text>
         <text x="29" y="108" fill="#587064" font-size="8.5"
               letter-spacing=".35">
@@ -400,13 +400,13 @@
         </text>
         
         <rect class="bar"
-              x="695" y="161"
-              width="29" height="52"
+              x="695" y="163"
+              width="29" height="50"
               rx="4" fill="#2F6B4F"
               style="animation-delay:1.300s"/>
 
         <text
-              x="709" y="152"
+              x="709" y="154"
               text-anchor="middle"
               fill="#2F6B4F" font-size="10"
               font-weight="700">
@@ -430,7 +430,7 @@
               text-anchor="middle"
               fill="#2F6B4F" font-size="10"
               font-weight="700">
-            135
+            138
         </text>
 
         <text x="774" y="238"
