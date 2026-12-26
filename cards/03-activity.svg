@@ -150,13 +150,13 @@
     </text>
     <text x="815" y="51" text-anchor="end" fill="#2F6B4F"
           font-size="12" font-weight="700">
-        Dec · 169
+        Dec · 175
     </text>
 
     
         <text x="28" y="91" fill="#2F6B4F"
               font-size="25" font-weight="740">
-            383
+            389
         </text>
         <text x="29" y="108" fill="#587064" font-size="8.5"
               letter-spacing=".35">
@@ -165,7 +165,7 @@
         
         <text x="225" y="91" fill="#173D32"
               font-size="25" font-weight="740">
-            1
+            3
         </text>
         <text x="226" y="108" fill="#587064" font-size="8.5"
               letter-spacing=".35">
@@ -174,7 +174,7 @@
         
         <text x="405" y="91" fill="#173D32"
               font-size="25" font-weight="740">
-            81
+            83
         </text>
         <text x="406" y="108" fill="#587064" font-size="8.5"
               letter-spacing=".35">
@@ -320,13 +320,13 @@
         </text>
         
         <rect class="bar"
-              x="435" y="206"
-              width="29" height="7"
+              x="435" y="207"
+              width="29" height="6"
               rx="4" fill="#2F6B4F"
               style="animation-delay:1.080s"/>
 
         <text
-              x="449" y="197"
+              x="449" y="198"
               text-anchor="middle"
               fill="#2F6B4F" font-size="10"
               font-weight="700">
@@ -380,13 +380,13 @@
         </text>
         
         <rect class="bar"
-              x="630" y="206"
-              width="29" height="7"
+              x="630" y="207"
+              width="29" height="6"
               rx="4" fill="#2F6B4F"
               style="animation-delay:1.245s"/>
 
         <text
-              x="644" y="197"
+              x="644" y="198"
               text-anchor="middle"
               fill="#2F6B4F" font-size="10"
               font-weight="700">
@@ -400,13 +400,13 @@
         </text>
         
         <rect class="bar"
-              x="695" y="172"
-              width="29" height="41"
+              x="695" y="173"
+              width="29" height="40"
               rx="4" fill="#2F6B4F"
               style="animation-delay:1.300s"/>
 
         <text
-              x="709" y="163"
+              x="709" y="164"
               text-anchor="middle"
               fill="#2F6B4F" font-size="10"
               font-weight="700">
@@ -430,7 +430,7 @@
               text-anchor="middle"
               fill="#2F6B4F" font-size="10"
               font-weight="700">
-            169
+            175
         </text>
 
         <text x="774" y="238"
